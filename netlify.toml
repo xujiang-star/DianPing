@@ -1,8 +1,10 @@
 # Netlify 配置文件 - 点评网
 
 [build]
-  # ⚠️ 不要手动设置 publish 目录！@netlify/plugin-nextjs 插件会自动处理
+  # 标准 next build：发布目录必须指向构建输出 .next
+  # （不设置会被解析为仓库根=base 导致插件报错；public 是静态资源目录也不行）
   command = "npm run build"
+  publish = ".next"
 
 # 使用官方 Next.js 插件（必须）
 [[plugins]]
