@@ -1,0 +1,11 @@
+export default function LoadingSpinner({ text = '加载中...' }: { text?: string }) {
+  return (
+    <div className="flex flex-col items-center justify-center py-12">
+      <div className="w-10 h-10 border-3 border-orange-200 border-t-orange-500 rounded-full animate-spin" />
+      <p className="mt-3 text-sm text-gray-500">{text}</p>
+      <style>{`
+        .border-3 { border-width: 3px; }
+      `}</style>
+    </div>
+  );
+}
