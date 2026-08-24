@@ -30,3 +30,4 @@ trae-browser-screenshots/
 
 # Local Netlify folder
 .netlify
+.env.local
